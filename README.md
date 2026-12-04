@@ -47,3 +47,4 @@ docker run -p 8000:8000 aqi-api
 Then call `POST http://127.0.0.1:8000/predict` with `hour`, `pm2_5`, `pm10`, `aqi_lag1`, `aqi_lag24`.
 - /history
 - Get /history :returns past predictions
+- GET /cities: current AQI of Lahore, Karachi and Islamabad, fetched concurrently with async code
