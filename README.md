@@ -48,3 +48,4 @@ Then call `POST http://127.0.0.1:8000/predict` with `hour`, `pm2_5`, `pm10`, `aq
 - /history
 - Get /history :returns past predictions
 - GET /cities: current AQI of Lahore, Karachi and Islamabad, fetched concurrently with async code
+- **Live demo:** https://lahore-weather-air-quality-vcrtytvycwzmbktr6t6gnu.streamlit.app/
